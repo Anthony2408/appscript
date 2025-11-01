@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Classic White Shirt",
+    "price": 1200,
+    "category": "Men",
+    "description": "Timeless white shirt for any occasion.",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+  },
+  {
+    "id": 2,
+    "title": "Denim Jacket",
+    "price": 2500,
+    "category": "Women",
+    "description": "Stylish denim jacket perfect for layering.",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+  },
+  {
+    "id": 3,
+    "title": "Running Shoes",
+    "price": 4000,
+    "category": "Sports",
+    "description": "Comfortable running shoes for daily wear.",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+  }
+]
